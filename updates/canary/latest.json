@@ -1,11 +1,11 @@
 {
-  "version": "0.32.0",
-  "notes": "Creator Manager canary 0.32.0",
-  "pub_date": "2026-11-28T18:13:25.646Z",
+  "version": "0.33.0",
+  "notes": "Creator Manager canary 0.33.0",
+  "pub_date": "2026-11-30T17:42:22.958Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/JAYCoolhq/Creator-Manager/releases/download/v0.32.0-canary/CreatorManager-Setup-0.32.0.exe",
-      "sha256": "3af1d08e5e9fc99e401af77cf6d4dc373b0408e264889c6be4d718e04de3fa6e"
+      "url": "https://github.com/JAYCoolhq/Creator-Manager/releases/download/v0.33.0-canary/CreatorManager-Setup-0.33.0.exe",
+      "sha256": "9699e2a817fb2992390fbc37ba0094177dc5eedd18f94b7bff5fdc76921dd02f"
     }
   }
 }
